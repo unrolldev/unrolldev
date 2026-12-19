@@ -1,4 +1,4 @@
-[![Prakash Choudhary · unrolldev](./assets/prakash.jpg)](https://unrolldev.vercel.app/)
+[![Prakash Choudhary · unrolldev](./assets/prakash-choudhary.jpg)](https://unrolldev.vercel.app/)
 
 **[Portfolio](https://unrolldev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/unrolldev/) · [Model checkpoints](https://huggingface.co/Midnightshark/BReC-DM6L-v2-91M-Instruct)**
 
