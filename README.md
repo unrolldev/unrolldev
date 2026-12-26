@@ -16,8 +16,8 @@ I use AI coding tools to explore designs and write code. I check the results by 
 
 ### What I write by hand
 
-I’m learning systems programming without AI assistance. In my [C++ and raylib playground](https://github.com/unrolldev/game_learning), I’m tracing the path from a keypress to a rendered frame. In [C](https://github.com/unrolldev/university-learning-c-cpp), I’m building a doubly linked list and following each pointer as the list changes.
+I’m learning systems programming without AI assistance. In my [C++ and raylib playground](https://github.com/unrolldev/game_learning), I’m tracing the path from a keypress to a rendered frame.
 
 ### More to try
 
-[Compare two towers in an earthquake](https://unrolldev.github.io/QuakeSim/) · [Dispatch a train](https://switchboard-amber.vercel.app/) · [Identify a mystery animal](https://guess-the-animal-henna.vercel.app/)
+[Compare two towers in an earthquake](https://unrolldev.github.io/QuakeSim/) · [Identify a mystery animal](https://guess-the-animal-henna.vercel.app/)
